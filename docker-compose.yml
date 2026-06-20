@@ -8,3 +8,6 @@ services:
     cap_add:
       - NET_ADMIN
       - NET_RAW
+
+    volumes:
+        - ./logs:/app/logs

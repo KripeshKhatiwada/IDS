@@ -14,7 +14,3 @@ logs/
 # Docker artifacts
 *.pid
 *.log
-
-# OS junk
-.DS_Store
-

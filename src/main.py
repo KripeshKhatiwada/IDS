@@ -1,21 +1,21 @@
 from sniffer import start_sniffing
 from detector import analyze_packet
 from alert import send_alert
+from config import debug_print, DEBUG
 
-print("🔥 IDS STARTED - NEW CODE LOADED")
 
 def process_packet(packet):
-    print("\n📦 PACKET RECEIVED")
+    debug_print("[main] packet received")
 
     result = analyze_packet(packet)
 
-    print("🔍 ANALYZE RESULT:", result)
-
-    # DEBUG MODE: always send something if pipeline works
     if result:
         send_alert(result)
     else:
-        print("❌ No rule triggered")
+        debug_print("[main] no rule triggered")
+
 
 if __name__ == "__main__":
+    mode = "DEBUG (verbose)" if DEBUG else "RUNNING (quiet, alerts only)"
+    print(f"IDS started — mode: {mode}")
     start_sniffing(process_packet)
