@@ -8,6 +8,6 @@ services:
       - NET_ADMIN
       - NET_RAW
     environment:
-      - IDS_DEBUG=false # set to true while testing, false once you trust it
+      - IDS_DEBUG=true # set to true while testing, false once you trust it
     volumes:
       - ./logs:/app/logs
