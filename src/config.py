@@ -21,12 +21,18 @@ def debug_print(*args):
         print(*args)
 
 
-# --- Detection thresholds  rn---
+# --- Detection thresholds (tune these as you test) ---
 SYN_THRESHOLD = 10       # SYNs from one source...
 SYN_WINDOW = 5           # ...within this many seconds -> flag as SYN flood
 
 PORT_SCAN_THRESHOLD = 8  # distinct dest ports from one source...
 PORT_SCAN_WINDOW = 5     # ...within this many seconds -> flag as port scan
 
-ALERT_COOLDOWN = 5       
-                          # from being spammed by one ongoing scan)
+ALERT_COOLDOWN = 5       # don't re-log the *exact same* alert message more
+                          # than once per this many seconds (alert.py)
+
+RULE_REPEAT_COOLDOWN = 20  # once a rule fires for a given source, don't let
+                            # it fire again for that source until this many
+                            # seconds pass — prevents one scan/flood from
+                            # producing hundreds of alerts while it's
+                            # still in progress (rules.py)
