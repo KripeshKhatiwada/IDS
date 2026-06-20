@@ -119,6 +119,10 @@ and confirm it landed in `logs/alerts.json`:
 cat logs/alerts.json
 ```
 
+it looks like for eg
+{message": "Possible SYN flood from 10.0.0.119 -> 10.0.0.119:443 (11 SYNs in 5s)", "timestamp": 1781991244.7030635}
+{"message": "Possible port scan from 10.0.0.119 -> 10.0.0.119 (9 distinct ports in 5s)", "timestamp": 1781991244.7055151}
+
 ## Project structure
 
 ```
