@@ -1,13 +1,13 @@
 services:
   ids:
-    build: 
+    build:
       context: .
       dockerfile: Dockerfile
     network_mode: host
-    
     cap_add:
       - NET_ADMIN
       - NET_RAW
-
+    environment:
+      - IDS_DEBUG=false  # set to true while testing, false once you trust it
     volumes:
-        - ./logs:/app/logs
+      - ./logs:/app/logs
