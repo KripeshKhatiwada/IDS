@@ -1,0 +1,12 @@
+alert==0.0.2
+cffi==2.0.0
+coloredlogs==15.0.1
+cryptography==49.0.0
+future==1.0.0
+humanfriendly==10.0
+pgpdump==1.5
+pycparser==3.0
+python-dateutil==2.9.0.post0
+scapy==2.7.0
+setuptools==82.0.1
+six==1.17.0

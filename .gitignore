@@ -1,0 +1,20 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+
+# Logs (VERY IMPORTANT for IDS)
+logs/
+*.log
+*.json
+
+# Docker artifacts
+*.pid
+*.log
+
+# OS junk
+.DS_Store
+
